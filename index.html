@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Село Хетох - Цунтинский район</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>Хетох</h1>
+                    <p>Цунтинский район</p>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#about">О селе</a></li>
+                    <li><a href="#gallery">Фотографии</a></li>
+                    <li><a href="#history">История</a></li>
+                    <li><a href="#video">Видео</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <!-- Герой-секция с большим фото -->
+        <div class="hero">
+            <div class="hero-overlay">
+                <div class="hero-content">
+                    <h2>Село в горах Дагестана</h2>
+                    <p>Место, где время течёт иначе</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержание -->
+    <main class="container">
+        <!-- Секция "О селе" -->
+        <section id="about" class="section">
+            <h2 class="section-title">Село Хетох</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Село Хетох расположено в Цунтинском районе Дагестана, в одном из самых живописных и труднодоступных уголков Кавказа.</p>
+                    
+                    <div class="facts">
+                        <div class="fact">
+                            <i class="fas fa-mountain"></i>
+                            <div>
+                                <h3>Высота над уровнем моря</h3>
+                                <p>Около 1800-2000 метров</p>
+                            </div>
+                        </div>
+                        <div class="fact">
+                            <i class="fas fa-home"></i>
+                            <div>
+                                <h3>Население</h3>
+                                <p>2-3 хозяйства, по 3-4 человека в каждом</p>
+                            </div>
+                        </div>
+                        <div class="fact">
+                            <i class="fas fa-history"></i>
+                            <div>
+                                <h3>Статус</h3>
+                                <p>Одно из самых высокогорных сёл района</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p>Село находится в окружении горных хребтов, с которых открываются потрясающие виды на долины и соседние вершины. Воздух здесь чистый, а природа сохранила свою первозданную красоту.</p>
+                </div>
+                <div class="about-image">
+                    <!-- Замените это фото на своё -->
+                    <img src="images/mountain-view.jpg" alt="Вид на горы у села Хетох">
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция с фотогалереей -->
+        <section id="gallery" class="section">
+            <h2 class="section-title">Фотографии села</h2>
+            <p class="section-subtitle">Добавьте сюда 10-15 фотографий. Замените примеры своими.</p>
+            
+            <div class="gallery-controls">
+                <button class="filter-btn active" data-filter="all">Все фото</button>
+                <button class="filter-btn" data-filter="old">Старые фото</button>
+                <button class="filter-btn" data-filter="modern">Современные</button>
+                <button class="filter-btn" data-filter="nature">Природа</button>
+            </div>
+            
+            <div class="gallery">
+                <!-- Фото 1 -->
+                <div class="gallery-item old">
+                    <img src="images/photo_2026-02-04_21-43-39.jpg" alt="Старое фото села Хетох">
+                    <div class="gallery-overlay">
+                        <p>Село Хетох, 1970-е годы</p>
+                    </div>
+                </div>
+                
+                <!-- Фото 2 -->
+                <div class="gallery-item nature">
+                    <img src="images/photo_2026-02-04_21-43-42.jpg" alt="Горы вокруг Хетох">
+                    <div class="gallery-overlay">
+                        <p>Горный пейзаж</p>
+                    </div>
+                </div>
+                
+                <!-- Фото 3 -->
+                <div class="gallery-item modern">
+                    <img src="images/photo_2026-02-04_21-43-43.jpg" alt="Хетох сегодня">
+                    <div class="gallery-overlay">
+                        <p>Вид на село сегодня</p>
+                    </div>
+                </div>
+                
+                <!-- Фото 4 -->
+                <div class="gallery-item nature">
+                    <img src="images/photo_2026-02-04_21-43-45.jpg" alt="Природа Цунтинского района">
+                    <div class="gallery-overlay">
+                        <p>Окрестности села</p>
+                    </div>
+                </div>
+                
+                <!-- Фото 5 -->
+                <div class="gallery-item old">
+                    <img src="images/photo_2026-02-04_21-43-48.jpg" alt="Жители села">
+                    <div class="gallery-overlay">
+                        <p>Жители Хетох, архивное фото</p>
+                    </div>
+                </div>
+                
+                <!-- Фото 6 -->
+                <div class="gallery-item modern">
+                    <img src="images/photo_2026-02-04_21-43-50.jpg" alt="Дорога к селу">
+                    <div class="gallery-overlay">
+                        <p>Дорога в Хетох</p>
+                    </div>
+                </div>
+
+                 
+                <!-- Фото 6 -->
+                <div class="gallery-item modern">
+                    <img src="images/photo_2026-02-04_21-56-34.jpg" alt="Дорога к селу">
+                    <div class="gallery-overlay">
+                        <p>Дорога в Хетох</p>
+                    </div>
+                </div>
+
+                 
+                <!-- Фото 6 -->
+                <div class="gallery-item modern">
+                    <img src="images/photo_2026-02-04_21-56-57.jpg" alt="Дорога к селу">
+                    <div class="gallery-overlay">
+                        <p>Дорога в Хетох</p>
+                    </div>
+                </div>
+
+                 
+                <!-- Фото 6 -->
+                <div class="gallery-item modern">
+                    <img src="images/photo_2026-02-04_21-57-02.jpg" alt="Дорога к селу">
+                    <div class="gallery-overlay">
+                        <p>Дорога в Хетох</p>
+                    </div>
+                </div>
+                
+                
+                <!-- ДОБАВЛЯЙТЕ СЮДА СВОИ ФОТОГРАФИИ -->
+                <!-- Скопируйте блок .gallery-item и вставьте перед этим комментарием -->
+                <!-- Не забудьте положить фото в папку images/ -->
+                
+            </div>
+            
+            <div class="gallery-note">
+                <p><i class="fas fa-info-circle"></i> Чтобы добавить свои фото: положите их в папку "images", затем скопируйте один из блоков выше и измените src="images/ВАШЕ_ФОТО.jpg"</p>
+            </div>
+        </section>
+
+        <!-- Секция с видео -->
+        <section id="video" class="section">
+            <h2 class="section-title">Видео о селе</h2>
+            <p class="section-subtitle">Добавьте 1-3 видео о Хетох и Цунтинском районе</p>
+            
+            <div class="video-container">
+                <!-- Видео 1 -->
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <!-- Замените это на своё видео -->
+                        <video controls poster="images/video-preview.jpg">
+                            <source src="videos/IMG_3193.MOV" type="video/mp4">
+                            Ваш браузер не поддерживает видео.
+                        </video>
+                    </div>
+                    <div class="video-info">
+                        <h3>Прогулка по селу Хетох</h3>
+                        <p>Небольшой видеоролик, показывающий красоту села и его окрестностей.</p>
+                    </div>
+                </div>
+                
+                <!-- Видео 2 -->
+                <div class="video-item">
+                    <div class="video-wrapper">
+                        <!-- Для YouTube видео (пример) -->
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Пример видео" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="video-info">
+                        <h3>Цунтинский район с высоты</h3>
+                        <p>Пример видео с YouTube. Замените ссылку на свою.</p>
+                    </div>
+                </div>
+                
+                <!-- ДОБАВЛЯЙТЕ СЮДА СВОИ ВИДЕО -->
+                <!-- Для загруженного видео: используйте тег <video> -->
+                <!-- Для YouTube: используйте <iframe> с ссылкой -->
+                
+            </div>
+        </section>
+
+        <!-- Секция с историей -->
+        <section id="history" class="section">
+            <h2 class="section-title">Историческая справка</h2>
+            <div class="history-content">
+                <div class="history-text">
+                    <p>Село Хетох имеет богатую историю, уходящую корнями в глубь веков. Как и многие высокогорные сёла Дагестана, оно было основано как укреплённое поселение.</p>
+                    <p>В советское время здесь действовала школа, магазин, функционировал колхоз. С течением времени большинство жителей переселились в равнинные районы, но несколько семей продолжают жить в родовом селе, сохраняя традиции и уклад жизни.</p>
+                    <p>Архитектура села типична для высокогорного Дагестана: каменные дома с плоскими крышами, узкие улочки, приспособленные к горному рельефу.</p>
+                </div>
+                <div class="history-image">
+                    <!-- Замените на историческое фото -->
+                    <img src="images/history.jpg" alt="Историческое фото Хетох">
+                    <p class="image-caption">Архивное фото села Хетох, середина XX века</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Село Хетох</h3>
+                    <p>Цунтинский район, Дагестан</p>
+                </div>
+                <div class="footer-info">
+                    <p><i class="fas fa-map-marker-alt"></i> Высокогорное село на высоте ~2000 м</p>
+                    <p><i class="fas fa-user"></i> Архив ведёт: [Ваше имя]</p>
+                    <p><i class="fas fa-calendar"></i> Обновлено: <span id="current-year">2024</span></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Сайт создан для сохранения памяти о селе Хетох</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="script.js"></script>
+</body>
+</html>
